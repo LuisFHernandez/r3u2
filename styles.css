@@ -1,0 +1,93 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f6f9;
+    color: #333333;
+    margin: 0;
+    padding: 30px 0;
+}
+
+.contenedor-principal {
+    width: 92%;
+    max-width: 580px;
+    margin: 0 auto;
+}
+
+#formulario-registro {
+    background-color: #ffffff;
+    padding: 25px 30px;
+    border: 1px solid #dcdfe6;
+    border-radius: 8px;
+}
+
+h1 {
+    font-size: 20px;
+    color: #2c3e50;
+    text-align: center;
+    margin-top: 0;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #3498db;
+    padding-bottom: 10px;
+}
+
+.campo-grupo {
+    margin-bottom: 18px;
+}
+
+label {
+    font-size: 14px;
+    color: #34495e;
+    font-weight: bold;
+    display: block;
+    margin-bottom: 6px;
+}
+
+.entrada-texto, .entrada-area {
+    width: 100%;
+    padding: 10px;
+    font-size: 14px;
+    font-family: inherit;
+    border: 1px solid #cccccc;
+    border-radius: 4px;
+    background-color: #fafafa;
+    box-sizing: border-box;
+}
+
+.entrada-texto:focus, .entrada-area:focus {
+    border-color: #3498db;
+    background-color: #ffffff;
+    outline: none;
+}
+
+.contenedor-checkboxes {
+    background-color: #f8f9fa;
+    padding: 15px;
+    border: 1px solid #e9ecef;
+    border-radius: 6px;
+}
+
+.opcion-checkbox {
+    font-size: 13px;
+    font-weight: normal;
+    color: #495057;
+    display: inline-block;
+    margin-right: 14px;
+    margin-bottom: 8px;
+    cursor: pointer;
+}
+
+#btn-registrar {
+    width: 100%;
+    background-color: #3498db;
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: bold;
+    padding: 12px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+#btn-registrar:hover {
+    background-color: #2980b9;
+}

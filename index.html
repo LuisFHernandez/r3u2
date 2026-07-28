@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro de la persona Usuaria</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="contenedor-principal">
+        <form id="formulario-registro" action="#" method="post">
+            <h1>Registro de la persona Usuaria</h1>
+
+            <div class="campo-grupo">
+                <label for="nombre">Nombre:</label>
+                <input type="text" id="nombre" name="nombre" class="entrada-texto" placeholder="Introduce tu nombre" required>
+            </div>
+
+            <div class="campo-grupo">
+                <label for="apellido">Apellido:</label>
+                <input type="text" id="apellido" name="apellido" class="entrada-texto" placeholder="Introduce tu apellido" required>
+            </div>
+
+            <div class="campo-grupo">
+                <label for="correo">Correo Electrónico:</label>
+                <input type="email" id="correo" name="correo" class="entrada-texto" placeholder="ejemplo@correo.com" required>
+            </div>
+
+            <div class="campo-grupo">
+                <label for="password">Contraseña:</label>
+                <input type="password" id="password" name="password" class="entrada-texto" placeholder="Ingresa tu contraseña" required>
+            </div>
+
+            <div class="campo-grupo">
+                <label for="descripcion">Descripción sobre ti:</label>
+                <textarea id="descripcion" name="descripcion" rows="4" class="entrada-area" placeholder="Platícanos una breve descripción sobre ti..."></textarea>
+            </div>
+
+            <div class="campo-grupo contenedor-checkboxes">
+                <label class="opcion-checkbox"><input type="checkbox" name="intereses" value="tecnologia"> Tecnología</label>
+                <label class="opcion-checkbox"><input type="checkbox" name="intereses" value="arte"> Arte</label>
+                <label class="opcion-checkbox"><input type="checkbox" name="intereses" value="deporte"> Deporte</label>
+                <label class="opcion-checkbox"><input type="checkbox" name="intereses" value="ciencias"> Ciencias</label>
+                <label class="opcion-checkbox"><input type="checkbox" name="intereses" value="filosofia"> Filosofía</label>
+                <label class="opcion-checkbox"><input type="checkbox" name="intereses" value="literatura"> Literatura</label>
+                <label class="opcion-checkbox"><input type="checkbox" name="intereses" value="salud"> Salud</label>
+                <label class="opcion-checkbox"><input type="checkbox" name="intereses" value="ia"> Inteligencia Artificial</label>
+                <label class="opcion-checkbox"><input type="checkbox" name="intereses" value="gadgets"> Gadgets y Dispositivos</label>
+                <label class="opcion-checkbox"><input type="checkbox" name="intereses" value="ciberseguridad"> Ciberseguridad</label>
+                <label class="opcion-checkbox"><input type="checkbox" name="intereses" value="salud-mental"> Salud Mental</label>
+                <label class="opcion-checkbox"><input type="checkbox" name="intereses" value="nutricion"> Nutrición y Dietas</label>
+                <label class="opcion-checkbox"><input type="checkbox" name="intereses" value="ejercicio"> Ejercicio Físico</label>
+                <label class="opcion-checkbox"><input type="checkbox" name="intereses" value="finanzas"> Finanzas Personales</label>
+                <label class="opcion-checkbox"><input type="checkbox" name="intereses" value="inversiones"> Inversiones</label>
+                <label class="opcion-checkbox"><input type="checkbox" name="intereses" value="emprendimiento"> Emprendimiento</label>
+                <label class="opcion-checkbox"><input type="checkbox" name="intereses" value="cine"> Cine y Series</label>
+                <label class="opcion-checkbox"><input type="checkbox" name="intereses" value="videojuegos"> Videojuegos</label>
+                <label class="opcion-checkbox"><input type="checkbox" name="intereses" value="viajes"> Viajes y Turismo</label>
+                <label class="opcion-checkbox"><input type="checkbox" name="intereses" value="moda"> Moda y Belleza</label>
+                <label class="opcion-checkbox"><input type="checkbox" name="intereses" value="medio-ambiente"> Medio Ambiente</label>
+                <label class="opcion-checkbox"><input type="checkbox" name="intereses" value="educacion"> Educación y Empleo</label>
+                <label class="opcion-checkbox"><input type="checkbox" name="intereses" value="redes-sociales"> Redes Sociales</label>
+                <label class="opcion-checkbox"><input type="checkbox" name="intereses" value="deportes-act"> Deportes</label>
+                <label class="opcion-checkbox"><input type="checkbox" name="intereses" value="espacio"> Ciencia y Espacio</label>
+                <label class="opcion-checkbox"><input type="checkbox" name="intereses" value="arte-cultura"> Cultura y Arte</label>
+                <label class="opcion-checkbox"><input type="checkbox" name="intereses" value="gastronomia"> Gastronomía</label>
+            </div>
+
+            <button type="submit" id="btn-registrar" class="boton-envio">Registrarse</button>
+        </form>
+    </div>
+
+</body>
+</html>
